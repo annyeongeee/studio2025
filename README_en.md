@@ -1,5 +1,5 @@
 ###### Other Language
-[English](https://github.com/annyeongee/studio2025/blob/main/README_en.md) | [한국어](https://github.com/annyeongee/studio2025/blob/main/README.md) | [日本語](https://github.com/annyeongee/studio2025/blob/main/README_ja.md)
+[English](https://github.com/annyeongeee/studio2025/blob/main/README_en.md) | [한국어](https://github.com/annyeongeee/studio2025/blob/main/README.md) | [日本語](https://github.com/annyeongeee/studio2025/blob/main/README_ja.md)
 
 <br/><br/><br/>
 
@@ -14,7 +14,7 @@
 <br/><br/><br/>
 
 ## Link
-- Live Site: https://annyeongee.github.io/studio2025/
+- Live Site: https://annyeongeee.github.io/studio2025/
 - Project Brief (Figma Slide): https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg
 - Design Mockup (Figma): https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1
 
@@ -102,7 +102,7 @@ In today's environment where countless designers and developers are active, havi
 
 <br/>
 
-### [Main Page](https://annyeongee.github.io/studio2025/)
+### [Main Page](https://annyeongeee.github.io/studio2025/)
 
 <details>
   <summary>Click to expand</summary>
@@ -154,7 +154,7 @@ In today's environment where countless designers and developers are active, havi
 
 <br/>
 
-### [Sub Page: Works](https://annyeongee.github.io/studio2025/pages/works.html)
+### [Sub Page: Works](https://annyeongeee.github.io/studio2025/pages/works.html)
 
 <details>
   <summary>Click to expand</summary>
@@ -191,7 +191,7 @@ In today's environment where countless designers and developers are active, havi
 <br/>
 
 ## Contact
-- GitHub: https://github.com/annyeongee
+- GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
 - LinkedIn: https://www.linkedin.com/in/annyeongee/
 

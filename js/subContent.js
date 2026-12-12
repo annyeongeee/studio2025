@@ -10,11 +10,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         }
       },
       schedule: "2025.06.23. - 2025.07.04. (Total 31 - 32 hours)",
@@ -42,7 +42,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
       designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/studio2025"
+      gitHub: "https://github.com/annyeongeee/studio2025"
     },
     {
       title: "MVDB",
@@ -85,7 +85,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
       designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-mvdb"
+      gitHub: "https://github.com/annyeongeee/project-mvdb"
     },
     {
       title: "국립국어원",
@@ -95,15 +95,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         }
       },
       schedule: "2025.03.24. - 2025.05.12. (Weekday only, 4 hours)",
@@ -133,7 +133,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
       designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-koreanlanguage"
+      gitHub: "https://github.com/annyeongeee/project-koreanlanguage"
     },
     {
       title: "NASA",
@@ -147,7 +147,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-nasa/"
+          url: "https://annyeongeee.github.io/project-nasa/"
         }
       },
       schedule: "2025.06.30. - 2025.07.08. (Total 21 - 22 hours)",
@@ -184,7 +184,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
       designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-nasa"
+      gitHub: "https://github.com/annyeongeee/project-nasa"
     },
     {
       title: "국립박물관문화재단",
@@ -240,7 +240,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
       designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-museumfoundation"
+      gitHub: "https://github.com/annyeongeee/project-museumfoundation"
     },
     {
       title: "스튜디오 지브리",
@@ -250,11 +250,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-ghibli/"
+          url: "https://annyeongeee.github.io/project-ghibli/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-ghibli/"
+          url: "https://annyeongeee.github.io/project-ghibli/"
         }
       },
       schedule: "2025.05.12 - 2025.06.09. (Weekday only, 5 - 6 hours)",
@@ -293,7 +293,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
       designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-ghibli"
+      gitHub: "https://github.com/annyeongeee/project-ghibli"
     },
     {
       title: "롯데리아",
@@ -303,11 +303,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         }
       },
       schedule: "2025.06.09. - 2025.06.17. (Weekday only, 5 - 6 hours)",
@@ -337,7 +337,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
       designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-lotteria"
+      gitHub: "https://github.com/annyeongeee/project-lotteria"
     },
     {
       title: "와일드 리프트",
@@ -347,7 +347,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-wildrift/"
+          url: "https://annyeongeee.github.io/project-wildrift/"
         }
       },
       schedule: "2025.06.17. - 2025.06.22. (Weekday only, 5 - 6 hours)",
@@ -379,7 +379,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
       designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-wildrift"
+      gitHub: "https://github.com/annyeongeee/project-wildrift"
     },
     {
       title: "클래스 101",
@@ -389,15 +389,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         }
       },
       schedule: "2025.05.12. - 2025.05.23. (Weekday only, 4 hours)",
@@ -427,7 +427,7 @@ const projectsContent = {
       ],
       projectBrief: "",
       designBrief: "",
-      gitHub: "https://github.com/annyeongee/project-class101"
+      gitHub: "https://github.com/annyeongeee/project-class101"
     },
 
   ],
@@ -442,11 +442,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         }
       },
       schedule: "2025.06.23. - 2025.07.04. (Total 31-32 hours)",
@@ -474,7 +474,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
       designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/studio2025"
+      gitHub: "https://github.com/annyeongeee/studio2025"
     },
     {
       title: "MVDB",
@@ -517,7 +517,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
       designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-mvdb"
+      gitHub: "https://github.com/annyeongeee/project-mvdb"
     },
     {
       title: "National Institute of Korean Language",
@@ -527,15 +527,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         }
       },
       schedule: "2025.03.24. - 2025.05.12. (Weekday only, 4 hours)",
@@ -565,7 +565,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
       designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-koreanlanguage"
+      gitHub: "https://github.com/annyeongeee/project-koreanlanguage"
     },
     {
       title: "NASA",
@@ -579,7 +579,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-nasa/"
+          url: "https://annyeongeee.github.io/project-nasa/"
         }
       },
       schedule: "2025.06.30. - 2025.07.08. (Total 21 - 22 hours)",
@@ -616,7 +616,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
       designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-nasa"
+      gitHub: "https://github.com/annyeongeee/project-nasa"
     },
     {
       title: "National Museum Foundation of Korea",
@@ -672,7 +672,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
       designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-museumfoundation"
+      gitHub: "https://github.com/annyeongeee/project-museumfoundation"
     },
     {
       title: "Studio Ghibli",
@@ -682,11 +682,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-ghibli/index_en.html"
+          url: "https://annyeongeee.github.io/project-ghibli/index_en.html"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-ghibli/index_en.html"
+          url: "https://annyeongeee.github.io/project-ghibli/index_en.html"
         }
       },
       schedule: "2025.05.12 - 2025.06.09. (Wekday only, 5 - 6 hours)",
@@ -725,7 +725,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
       designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-ghibli"
+      gitHub: "https://github.com/annyeongeee/project-ghibli"
     },
     {
       title: "Lotteria",
@@ -735,11 +735,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         }
       },
       schedule: "2025.06.09. - 2025.06.17. (Weekday only, 5 - 6 hours)",
@@ -769,7 +769,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
       designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-lotteria"
+      gitHub: "https://github.com/annyeongeee/project-lotteria"
     },
     {
       title: "Wild Rift",
@@ -779,7 +779,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-wildrift/"
+          url: "https://annyeongeee.github.io/project-wildrift/"
         }
       },
       schedule: "2025.06.17. - 2025.06.22. (Weekday only, 5 - 6 hours)",
@@ -811,7 +811,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
       designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-wildrift"
+      gitHub: "https://github.com/annyeongeee/project-wildrift"
     },
     
     {
@@ -822,15 +822,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         }
       },
       schedule: "2025.05.12. - 2025.05.23. (Weekdays only, 4 hours)",
@@ -860,7 +860,7 @@ const projectsContent = {
       ],
       projectBrief: "",
       designBrief: "",
-      gitHub: "https://github.com/annyeongee/project-class101"
+      gitHub: "https://github.com/annyeongeee/project-class101"
     },
     
   ],
@@ -875,11 +875,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/studio2025/"
+          url: "https://annyeongeee.github.io/studio2025/"
         }
       },
       schedule: "2025.06.23. - 2025.07.04. (合計31-32時間)",
@@ -907,7 +907,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/t0gQ19HADYSrVkqbtzVifg",
       designBrief: "https://www.figma.com/design/8OkxmWio2kC2G2lr2v9kuS/studio2025?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/studio2025"
+      gitHub: "https://github.com/annyeongeee/studio2025"
     },
     {
       title: "MVDB",
@@ -950,7 +950,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/xPmnWvX6STPm9al7HdCQVZ",
       designBrief: "https://www.figma.com/design/eyUPSfw92BHOVQn9qYuYzx/project-mvdb?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-mvdb"
+      gitHub: "https://github.com/annyeongeee/project-mvdb"
     },
     {
       title: "国立国語院",
@@ -960,15 +960,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-koreanlanguage/"
+          url: "https://annyeongeee.github.io/project-koreanlanguage/"
         }
       },
       schedule: "2025.03.24. - 2025.05.12. (平日のみ、4時間)",
@@ -998,7 +998,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/tHOKI4lWpkdXqijI0FIqNv",
       designBrief: "https://www.figma.com/design/eaGRSDiJKHc7iloTXFowZh/project-koreanlanguage?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-koreanlanguage"
+      gitHub: "https://github.com/annyeongeee/project-koreanlanguage"
     },
     {
       title: "NASA",
@@ -1012,7 +1012,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-nasa/"
+          url: "https://annyeongeee.github.io/project-nasa/"
         }
       },
       schedule: "2025.06.30. - 2025.07.08. (合計21-22時間)",
@@ -1049,7 +1049,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/Tw2G6yCKO9KrGJ4zhjOzUH",
       designBrief: "https://www.figma.com/design/cM77aRt8LS2gmufoXWnphR/project-nasa?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-nasa"
+      gitHub: "https://github.com/annyeongeee/project-nasa"
     },
     {
       title: "国立博物館文化財団",
@@ -1105,7 +1105,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/bS0jrjF6AMhiay3JRl1A24",
       designBrief: "https://www.figma.com/design/Y5N7O28Im9YE5pOPUX2djZ/project-museumfoundation?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-museumfoundation"
+      gitHub: "https://github.com/annyeongeee/project-museumfoundation"
     },
     {
       title: "スタジオジブリ",
@@ -1115,11 +1115,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-ghibli/index_jp.html"
+          url: "https://annyeongeee.github.io/project-ghibli/index_jp.html"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-ghibli/index_jp.html"
+          url: "https://annyeongeee.github.io/project-ghibli/index_jp.html"
         }
       },
       schedule: "2025.05.12 - 2025.06.09. (平日のみ、5-6時間)",
@@ -1158,7 +1158,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/RX7PbBWflA6PiqhygjYwkZ",
       designBrief: "https://www.figma.com/design/78zRSUtttwvSDBZHKXUwP8/project-ghibli?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-ghibli"
+      gitHub: "https://github.com/annyeongeee/project-ghibli"
     },
     {
       title: "ロッテリア",
@@ -1168,11 +1168,11 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-lotteria/"
+          url: "https://annyeongeee.github.io/project-lotteria/"
         }
       },
       schedule: "2025.06.09. - 2025.06.17. (平日のみ、5-6時間)",
@@ -1202,7 +1202,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/BugzopNrsoWS7gA4SzW5K5",
       designBrief: "https://www.figma.com/design/HGWcu50mnEwumuXU5SEUiH/project-lotteria?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-lotteria"
+      gitHub: "https://github.com/annyeongeee/project-lotteria"
     },
     {
       title: "ワイルドリフト",
@@ -1212,7 +1212,7 @@ const projectsContent = {
       demo: {
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-wildrift/"
+          url: "https://annyeongeee.github.io/project-wildrift/"
         }
       },
       schedule: "2025.06.17. - 2025.06.22. (平日のみ、5-6時間)",
@@ -1244,7 +1244,7 @@ const projectsContent = {
       ],
       projectBrief: "https://www.figma.com/deck/CMCSS23yKzPgwZ0JdnJOAk",
       designBrief: "https://www.figma.com/design/K2NZgSBC0pxUIwae6TqgY5/project-wildrift?m=auto&t=y4JyuIv1TENEOeXH-1",
-      gitHub: "https://github.com/annyeongee/project-wildrift"
+      gitHub: "https://github.com/annyeongeee/project-wildrift"
     },
     {
       title: "クラス101",
@@ -1254,15 +1254,15 @@ const projectsContent = {
       demo: {
         mobile: {
           device: "Mobile",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         tablet: {
           device: "Tablet",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         },
         desktop: {
           device: "Desktop",
-          url: "https://annyeongee.github.io/project-class101/index.html"
+          url: "https://annyeongeee.github.io/project-class101/index.html"
         }
       },
       schedule: "2025.05.12. - 2025.05.23. (平日のみ、4時間)",
@@ -1292,7 +1292,7 @@ const projectsContent = {
       ],
       projectBrief: "",
       designBrief: "",
-      gitHub: "https://github.com/annyeongee/project-class101"
+      gitHub: "https://github.com/annyeongeee/project-class101"
     },
     
   ]
