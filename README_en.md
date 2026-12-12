@@ -193,7 +193,7 @@ In today's environment where countless designers and developers are active, havi
 ## Contact
 - GitHub: https://github.com/annyeongeee
 - Email: annyeong.dev@gmail.com
-- LinkedIn: https://www.linkedin.com/in/annyeongee/
+- LinkedIn: https://www.linkedin.com/in/annyeongeee/
 
 
 <br/><br/><br/>
